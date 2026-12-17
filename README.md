@@ -1,6 +1,6 @@
 # Análisis de ventas y marketing con Python
 
-Análisis exploratorio de 3.000 ventas de un retail durante 2024: limpieza, KPIs, productos y categorías, estacionalidad y cruce con campañas de marketing. Proyecto final del curso Análisis de Datos con Python (Talento Tech, 2025), con una revisión posterior en la que corregí tres errores del análisis original.
+Análisis exploratorio de 3.000 ventas de un retail durante 2024: limpieza, KPIs, productos y categorías, estacionalidad y cruce con campañas de marketing. Proyecto final del curso Análisis de Datos con Python (Talento Tech, 2025), con una revisión posterior: le pedí a Claude (una IA de Anthropic) que revisara el proyecto y encontró tres errores del análisis original, que quedaron corregidos en el notebook.
 
 **Herramientas:** Python · pandas · NumPy · SciPy · Matplotlib · Seaborn · Jupyter / Google Colab
 
@@ -47,7 +47,7 @@ Tres archivos provistos por el curso, con datos simulados (`data/`):
 
 **Ventas durante las campañas.** De las 2.998 ventas, 768 ocurrieron mientras su producto tenía una campaña activa. Esas ventas suman USD 152.161 en email, USD 139.197 en TV y USD 125.450 en redes sociales. Es una asociación: no hay un grupo sin campaña para comparar, así que no mide el efecto de cada canal.
 
-### Qué corregí en la revisión
+### Qué se corrigió en la revisión
 
 | Análisis original | Problema | Corrección |
 |---|---|---|
